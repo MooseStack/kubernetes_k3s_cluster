@@ -70,6 +70,8 @@ projects:
         kind: ServiceAccount
       - group: ""
         kind: Secret
+      - group: external-secrets.io
+        kind: ExternalSecret
   - name: immich
     description: Argo CD project for Immich
     sourceRepos:
