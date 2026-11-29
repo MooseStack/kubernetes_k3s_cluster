@@ -42,6 +42,19 @@ spec:
         # components use the namespace matching their directory.
         namespace: '{{ "{{ if eq .path.basename \"clusterwide\" }}default{{ else }}{{ .path.basename }}{{ end }}" }}'
 
+      ignoreDifferences:
+        - group: ""
+          kind: Secret #so far only used by by gitops/infra/components/external-secrets-operator/templates/bitwarden-auth-token.yaml
+          jsonPointers:
+            - /data
+            - /stringData
+        - group: external-secrets.io
+          kind: ClusterSecretStore
+          name: bitwarden-secretstore
+          jsonPointers:
+            - /spec/provider/bitwardensecretsmanager/organizationID # will manually set this value
+            - /spec/provider/bitwardensecretsmanager/projectID # will manually set this value
+
       syncPolicy:
         automated:
           prune: true
@@ -55,6 +68,7 @@ spec:
         syncOptions:
           - CreateNamespace=true
           - ServerSideApply=true
+          - RespectIgnoreDifferences=true
 
         retry:
           limit: 2

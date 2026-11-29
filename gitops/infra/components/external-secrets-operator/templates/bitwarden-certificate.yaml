@@ -1,0 +1,13 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: bitwarden-sdk-server
+spec:
+  secretName: bitwarden-tls-certs
+  issuerRef:
+    name: selfsigned
+    kind: ClusterIssuer
+    group: cert-manager.io
+  dnsNames:
+    - bitwarden-sdk-server.external-secrets-operator.svc
+    - bitwarden-sdk-server.external-secrets-operator.svc.cluster.local

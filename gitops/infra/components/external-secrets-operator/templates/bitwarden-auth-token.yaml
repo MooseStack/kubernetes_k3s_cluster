@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: bitwarden-auth-token
+type: Opaque
+data:
+  token: UkVQTEFDRV9NRQ== # encoded to "REPLACE_ME" this needs to be manually replaced with bitwardens machine auth token

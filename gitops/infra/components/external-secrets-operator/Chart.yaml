@@ -1,0 +1,10 @@
+apiVersion: v2
+name: external-secrets-operator
+description: Install External Secrets Operator with the Bitwarden SDK server
+type: application
+version: 0.1.0
+
+dependencies:
+  - name: external-secrets
+    version: 2.15.0
+    repository: https://charts.external-secrets.io

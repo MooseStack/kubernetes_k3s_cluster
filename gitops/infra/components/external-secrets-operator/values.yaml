@@ -1,0 +1,7 @@
+external-secrets:
+  bitwarden-sdk-server:
+    enabled: true
+    image:
+      tls:
+        enabled: true
+        secretName: bitwarden-tls-certs
