@@ -7,7 +7,7 @@ spec:
   capacity:
     storage: 300Gi
   nfs:
-    server: 172.16.0.9
+    server: synology.homelab
     path: /volume1/immich
   storageClassName: immich-nfs
   accessModes:
