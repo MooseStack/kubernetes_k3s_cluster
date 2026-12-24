@@ -9,7 +9,7 @@ sources:
   # Deploy Gatus Helm Chart with my custom values file
   - repoURL: https://twin.github.io/helm-charts
     chart: gatus
-    targetRevision: 1.5.0
+    targetRevision: 1.5.0 #they dont always update the chart version with latest gatus image, so update image.tag in values.yaml
     helm:
       valueFiles:
         - $values/gitops/apps/gatus/values.yaml

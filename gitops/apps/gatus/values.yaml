@@ -1,3 +1,10 @@
+# Override values for the gatus helm chart - https://github.com/TwiN/helm-charts/blob/master/charts/gatus/values.yaml
+
+image:
+  repository: docker.io/twinproduction/gatus
+  # Overrides the Gatus image tag whose default is the chart appVersion
+  tag: "v5.38.0"
+
 persistence:
   enabled: true
 
