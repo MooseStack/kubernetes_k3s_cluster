@@ -30,7 +30,7 @@ removing a K3s cluster using the upstream collection: [k3s-ansible](https://gith
    | `k3s_version` | `v1.36.4+k3s1` | Default K3s install version. The upgrade variables file overrides it. |
    | `argocd_install_state` | `install` | Argo CD Helm action: `install` or `remove`. Will also install helm. Leave blank otherwise.|
    | `argo_bootstrap` | `true` | Apply the manifests in `2-argo_bootstrap` after the Argo CD installation. |
-   | `argocd_chart_version` | `10.9.1` | Argo CD Helm chart version to install or upgrade to. |
+   | `argocd_chart_version` | `10.20.14` | Argo CD Helm chart version to install or upgrade to. |
    | `helm_version` | `v3.22.0` | Helm CLI version to install on the cluster server before the Argo CD playbook runs. |
    | `controller_kubeconfig` | `/etc/rancher/k3s/k3s.yaml` | Target Kubeconfig used to install ArgoCD |
    | `os_packages` | `nfs-utils` | List of operating system packages to install on all cluster hosts. Leave empty or omit to skip package installation. |

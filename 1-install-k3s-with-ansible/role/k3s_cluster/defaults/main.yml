@@ -6,7 +6,7 @@ argo_bootstrap: false
 os_packages: []
 firewalld_public_zone_ports_to_open: []
 
-argocd_chart_version: "10.9.1"
+argocd_chart_version: "10.20.14"
 helm_version: "v3.22.0"
 controller_kubeconfig: /etc/rancher/k3s/k3s.yaml
 
