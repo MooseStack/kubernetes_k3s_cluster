@@ -9,7 +9,7 @@ sources:
   # Deploy Immich Helm Chart with my custom values file
   - repoURL: ghcr.io/immich-app/immich-charts #https://github.com/immich-app/immich-charts
     chart: immich
-    targetRevision: 0.13.4
+    targetRevision: 0.14.0
     helm:
       valueFiles:
         - $values/gitops/apps/immich/values.yaml

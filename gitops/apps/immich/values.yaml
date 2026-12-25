@@ -6,7 +6,7 @@ controllers:
     containers:
       main:
         image:
-          tag: "v3.4.2"
+          tag: "v4.0.1"
         env:
           DB_HOSTNAME:
             valueFrom:
